@@ -1,7 +1,7 @@
 #### Syntax: `newcom <command name> <mod-only> <reply-in-pm> <message>`
 >Create custom commands.
 
-##### Parameters
+##### Parameter(s):
 * `command name`
   * Name of command without prefix.
 * `mod-only (true|false)`
@@ -11,6 +11,6 @@
 * `message`
   * The message to be sent when the command is given.
 
-##### Example
+##### Example(s):
 * ModUser: `!newcom spook false false BOO! Scared ya!`
   * The new custom command would be `!spook` which would be enabled for all members to use, would reply in-channel, and the returned message would be `BOO! Scared ya!`.
