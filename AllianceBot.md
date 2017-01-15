@@ -1,0 +1,1 @@
+AllianceBot is a chat bot for Discord that offers quite a few commands.
