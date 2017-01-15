@@ -1,0 +1,21 @@
+### Main  
+* [[Home]]  
+
+### Commands  
+* [[Enable]]  
+* [[Disable]]  
+* [[Newcom]]  
+* [[Editcom]]  
+* [[Delcom]]  
+* [[Dist]]  
+* [[WR]]  
+* [[SS]]  
+* [[Advent]]  
+* [[Speedy]]  
+* [[Help/Cmds]]  
+* [[Role]]  
+* [[Win]]  
+* [[Rip]]  
+* [[TF]]  
+* [[Sign]]  
+* [[Uptime]]  
