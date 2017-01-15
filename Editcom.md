@@ -1,5 +1,5 @@
 #### Syntax: `editcom <command name> <mod-only> <reply-in-pm> <message>`
-Edit custom commands.
+>Edit already-existing custom commands.
 
 ##### Parameters
 * `command name`
