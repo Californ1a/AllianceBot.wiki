@@ -1,5 +1,5 @@
 #### Syntax: `ss`
 >Returns a countdown until the next Speedy Saturday.
 
-##### Example
+##### Example(s):
 * RegUser: `!ss`
