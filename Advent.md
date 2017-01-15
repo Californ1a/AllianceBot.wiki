@@ -1,7 +1,7 @@
 #### Syntax: `advent (set|del) (<datetime> <event name>)`  
 >Creates a custom event countdown. Only one event is supported.
 
-##### Parameters
+##### Parameter(s):
 * `set|del`
   * Optional parameter for Moderators to set a new event or delete the current event. When deleting, neither the date nor the name parameters are required because there can only ever be one event countdown at a time.
 * `datetime`
@@ -9,7 +9,7 @@
 * `event name`
   * When setting a new event, provide a name for the event.
 
-##### Examples
+##### Example(s):
 * ModUser: `!advent set 2016-02-08T13:30:20 Some Name`
   * Set an event named *Some Name* to start at February 8th, 2016 at 1:30:20 PM.
 * ModUser: `!advent del`
