@@ -6,5 +6,5 @@
   * Command name to be disabled on that server, without the prefix.
 
 ##### Example:
-* ServOwner: `!remcomfromserv advent`
+* ServOwner: `!disable advent`
   * Disables the `!advent` hardcoded command on the server.
