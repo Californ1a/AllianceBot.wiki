@@ -1,7 +1,7 @@
 #### Syntax: `editcom <command name> <mod-only> <reply-in-pm> <message>`
 >Edit already-existing custom commands.
 
-##### Parameters
+##### Parameter(s):
 * `command name`
   * Name of command without prefix.
 * `mod-only (true|false)`
@@ -11,6 +11,6 @@
 * `message`
   * The message to be sent when the command is given.
 
-##### Example
+##### Example(s):
 * ModUser: `!editcom spook false false BOO! Scared ya!`
   * The custom command to edit would be `!spook` which would be enabled for all members to use, would reply in-channel, and the returned message would be `BOO! Scared ya!`.
