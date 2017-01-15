@@ -1,7 +1,7 @@
 #### Syntax: `rip (<key>|list|add|del) (<quote>)`
 >Obtain rip quotes either randomly or via keyword search. Using no parameters returns a random quote. Moderators can add and remove quotes from the list.
 
-##### Parameters
+##### Parameter(s):
 * `key`
   * Supply a keyword to search for a specific quote.
 * `list`
@@ -13,7 +13,7 @@
 * `quote`
   * The quote to be added to the list or removed from the list. For deletion, it must be an exact match. Use `list` and copy+paste from the full list.
 
-##### Examples
+##### Example(s):
 * RegUser: `!rip nitro`
   * Return a rip message matching `nitro`.
 * ModUser: `!rip add Failure!`
