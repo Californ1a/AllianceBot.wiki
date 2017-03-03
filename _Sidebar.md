@@ -9,7 +9,7 @@
 * [[Dist]]  
 * [[Editcom]]  
 * [[Enable]]  
-* [[Help/Cmds]]  
+* [[Help]]  
 * [[Newcom]]  
 * [[Rip]]  
 * [[Role]]  
