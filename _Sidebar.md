@@ -17,6 +17,7 @@
 * [[Speedy]]  
 * [[SS]]  
 * [[Strivia]]  
+* [[Toggle]]  
 * [[TF]]  
 * [[Tscore]]  
 * [[Uptime]]  
