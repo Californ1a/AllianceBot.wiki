@@ -6,6 +6,7 @@
 * [[Bet]]  
 * [[Checkrole]]  
 * [[Delcom]]  
+* [[Dice]]  
 * [[Disable]]  
 * [[Dist]]  
 * [[Editcom]]  
