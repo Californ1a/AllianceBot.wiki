@@ -3,6 +3,7 @@
 
 ### Commands  
 * [[Advent]]  
+* [[Bet]]  
 * [[Checkrole]]  
 * [[Delcom]]  
 * [[Disable]]  
