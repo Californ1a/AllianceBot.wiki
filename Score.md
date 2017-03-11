@@ -1,4 +1,4 @@
-#### Syntax: `tscore (<@mention>|board|b|set|give) (<@mention>) (<score>)`
+#### Syntax: `score (<@mention>|board|b|set|give) (<@mention>) (<score>)`
 >Obtain your or other's score and rank, Moderators can set the score of others.
 
 ##### Parameter(s):
@@ -16,15 +16,15 @@
  * For Moderators, the amount to set or give score for the mentioned user.
 
 ##### Example(s):
-* RegUser: `!tscore`
+* RegUser: `!score`
   * Display your current rank and score.
-* RegUser: `!tscore b`
+* RegUser: `!score b`
   * Display the current scoreboard.
-* ModUser: `!tscore set @Alliance 10`
+* ModUser: `!score set @Alliance 10`
   * Set Alliance's score to 10.
-* ModUser: `!tscore set @Alliance 0`
+* ModUser: `!score set @Alliance 0`
   * Remove Alliance from the board.
-* ModUser: `!tscore give @Alliance 10`
+* ModUser: `!score give @Alliance 10`
   * Add 10 to Alliance's current score.
-* ModUser: `!tscore give @Alliance -10`
+* ModUser: `!score give @Alliance -10`
   * Remove 10 from Alliance's current score.
