@@ -10,6 +10,7 @@
 * [[Dist]]  
 * [[Editcom]]  
 * [[Help]]  
+* [[Hype]]  
 * [[Newcom]]  
 * [[Rip]]  
 * [[Role]]  
