@@ -1,2 +1,2 @@
-#### Syntax: `tf (<key>|list|add|del) (<quote>)`
+#### Syntax: `tableflip (<key>|list|add|del) (<quote>)`
 >Obtain tableflip ascii emotes either randomly or via search. Using no parameters returns a random quote. Moderators can add and remove quotes from the list. See [[Win]] or [[Rip]].
