@@ -1,26 +1,47 @@
 ### Main  
 * [[Home]]  
 
-### Commands  
+### Commands (Perm Level 0+ [Everyone])  
 * [[Advent]]  
 * [[Bet]]  
 * [[Checkrole]]  
-* [[Delcom]]  
 * [[Dice]]  
 * [[Dist]]  
-* [[Editcom]]  
+* [[Enter]]  
+* [[Giveaway]]  
 * [[Help]]  
-* [[Hype]]  
-* [[Newcom]]  
-* [[Rip]]  
-* [[Role]]  
+* ~~[[Hype]]~~  
+* [[Num]]  
+* [[Ping]]  
+* ~~[[Rip]]~~  
 * [[Score]]  
-* [[Sign]]  
+* [[Scramble]]  
+* [[Servers]]  
+* ~~[[Sign]]~~  
 * [[Speedy]]  
 * [[SS]]  
 * [[Strivia]]  
 * [[Tablelip]]  
-* [[Toggle]]  
 * [[Uptime]]  
-* [[Win]]  
+* ~~[[Win]]~~  
 * [[WR]]  
+
+### Commands (Perm Level 1+ [Member])  
+* [[Remindme]]  
+
+### Commands (Perm Level 2+ [Moderator])  
+* [[Delcom]]  
+* [[Editcom]]  
+* [[Lockdown]]  
+* [[Newcom]]  
+* [[Purge]]  
+* [[Role]]  
+* [[Timeout]]  
+
+### Commands (Perm Level 3+ [Admin])  
+* [[Config]]  
+
+### Commands (Perm Level 4 [Bot Owner])  
+* [[Eval]]  
+* [[Reload]]  
+* [[Toggle]]  
