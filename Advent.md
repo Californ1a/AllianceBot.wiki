@@ -1,5 +1,5 @@
-#### Syntax: `advent (set|del) (<datetime> <event name>)`  
->Creates a custom event countdown. Only one event is supported.
+#### Syntax: `advent [set|del] [<datetime> <event name>]`  
+>Get the time remaining until the preset event. Moderators can set a new event or delete the current event.
 
 ##### Parameter(s):
 * `set|del`
