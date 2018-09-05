@@ -10,7 +10,6 @@
 * [[Enter]]  
 * [[Giveaway]]  
 * [[Help]]  
-* ~~[[Hype]]~~  
 * [[Num]]  
 * [[Ping]]  
 * ~~[[Rip]]~~  
